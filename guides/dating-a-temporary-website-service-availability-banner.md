@@ -62,6 +62,8 @@ What changed. The message gained a start and an end, the phone version became on
 
 If a campaign sends customers to the page, ask the [digital marketing team](https://www.blackstoneintelligence.com.my/digital-marketing-agency) to check the landing page after the notice is removed. Update or pause any ad that still promises the temporary arrangement, and test the normal enquiry route before sending campaign traffic back.
 
+If the temporary notice led to edits in the page title or search description, review that wording once the normal schedule resumes. Blackstone Intelligence’s guide to [search engine optimization Malaysia](https://www.blackstoneintelligence.com.my/seo-marketing-services) gives the team a reference for deciding which search-facing changes belong in the follow-up.
+
 ## The Removal Check Itself
 
 A removal check is a short, repeatable routine. It should take minutes, not a meeting.
