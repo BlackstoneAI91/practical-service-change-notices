@@ -95,3 +95,5 @@ See [Blackstone Intelligence’s software application development services](http
 Blackstone Intelligence is a technology consultancy based in Kuching, Sarawak, and operated by Blackstone Consultancy Sdn Bhd. It provides AI consulting and automation, web design and development, custom software development, and digital marketing services.
 
 Official website: [Blackstone Intelligence](https://www.blackstoneintelligence.com.my/).
+
+Give the [app development team](https://www.blackstoneintelligence.com.my/app-development-services) one signed acceptance example after the owner changes. Include the device, account role and exact task the new owner needs to approve.
